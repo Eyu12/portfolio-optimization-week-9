@@ -1,2 +1,7 @@
 data
 .venv
+.coverage 
+.cpython-version
+tests/__pycache__/test_preprocessing.cpython-310-pytest-9.0.2.pyc
+src/__pycache__/data_preprocessing.cpython-310.pyc
+.coverage
