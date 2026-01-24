@@ -5,3 +5,5 @@ data
 tests/__pycache__/test_preprocessing.cpython-310-pytest-9.0.2.pyc
 src/__pycache__/data_preprocessing.cpython-310.pyc
 .coverage
+tests/__pycache__/test_models.cpython-310-pytest-9.0.2.pyc
+src/__pycache__/forecasting_models.cpython-310.pyc
