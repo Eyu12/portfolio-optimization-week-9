@@ -62,4 +62,116 @@ This project focuses on **time series forecasting** for portfolio management opt
 
 ---
 
+## Task 2: Build Time Series Forecasting Models
+
+### Objective
+Develop, train, and evaluate time series forecasting models to predict **Tesla (TSLA)** future stock prices.  
+This task compares **classical statistical models** and **deep learning approaches** to analyze trade-offs between model complexity, interpretability, and predictive performance.
+
+---
+
+## Methodology
+
+### 1. Prepare Data for Modeling
+- Use the cleaned TSLA dataset from Task 1.
+- Split the data **chronologically** to preserve temporal dependency:
+  - **Training set:** 2015 – 2024
+  - **Testing set:** 2025 – 2026
+- Random shuffling is **not applied**, as it violates time series assumptions.
+
+---
+
+### 2. ARIMA / SARIMA Model Implementation
+
+#### Model Selection
+- Analyze **ACF and PACF plots** to estimate ARIMA parameters:
+  - `(p, d, q)`
+- Use **auto_arima (pmdarima)** to automate parameter selection.
+- For seasonal behavior, extend to **SARIMA** with parameters:
+  - `(P, D, Q, m)`
+
+#### Model Training and Forecasting
+- Fit the selected ARIMA/SARIMA model on the training dataset.
+- Generate forecasts for the test period.
+- Compare predicted values against actual prices.
+
+---
+
+### 3. LSTM Model Implementation
+
+#### Data Preparation
+- Convert the time series into **supervised learning sequences**.
+- Use a sliding window approach:
+  - Example: last **60 days** → predict the next day’s price.
+- Normalize data to improve neural network convergence.
+
+#### Model Architecture
+- Input layer matching sequence length
+- One or more **LSTM layers**
+- Fully connected **Dense output layer**
+- Loss function: Mean Squared Error (MSE)
+- Optimizer: Adam
+
+#### Training and Forecasting
+- Train using selected hyperparameters:
+  - Epochs
+  - Batch size
+  - Learning rate
+- Generate predictions for the test period.
+
+---
+
+### 4. Model Optimization
+
+#### ARIMA/SARIMA
+- Use:
+  - Grid search
+  - `auto_arima`
+- Optimize based on AIC/BIC and validation performance.
+
+#### LSTM
+- Experiment with:
+  - Number of layers
+  - Number of neurons
+  - Epochs and batch size
+  - Learning rate
+- Select configuration with best generalization on test data.
+
+---
+
+### 5. Model Evaluation and Comparison
+
+#### Performance Metrics
+Evaluate all models using:
+- **MAE** – Mean Absolute Error
+- **RMSE** – Root Mean Squared Error
+- **MAPE** – Mean Absolute Percentage Error
+
+#### Comparison
+- Create a comparison table summarizing all metrics.
+- Discuss:
+  - Which model performs better
+  - Reasons related to:
+    - Non-linearity handling
+    - Long-term dependency capture
+    - Interpretability vs. accuracy
+
+---
+
+## Deliverables
+- Trained **ARIMA/SARIMA model** with documented parameters
+- Trained **LSTM model** with documented architecture and hyperparameters
+- **Model comparison table** with MAE, RMSE, and MAPE
+- Discussion justifying **model selection and performance differences**
+
+---
+
+## Key Takeaways
+- Statistical models provide interpretability and efficiency.
+- LSTM models capture non-linear patterns and long-term dependencies.
+- Model choice depends on forecasting horizon, data complexity, and performance requirements.
+
+---
+
+
 
