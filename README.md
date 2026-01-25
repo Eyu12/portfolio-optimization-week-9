@@ -271,3 +271,48 @@ Use insights from your Tesla forecast to construct an optimal portfolio using **
 4. **Written Justification**  
    - One paragraph explaining your portfolio selection rationale.
 
+# Task 5 - Strategy Backtesting
+
+## Objective
+Validate your portfolio strategy by simulating its performance on historical data and comparing it against a benchmark. While forecasts and optimized portfolios are hypotheses, backtesting serves as the experiment to test their effectiveness. This task evaluates whether your model-driven approach would have outperformed a simple passive strategy.
+
+## Instructions
+
+### 1. Define Backtesting Period
+- Use the last year of your dataset (e.g., January 2025 – January 2026) as the backtesting window.
+- Ensure this period was **not used for training** your models.
+
+### 2. Define a Benchmark
+- Create a simple benchmark portfolio for comparison.
+- Suggested benchmark: **Static 60% SPY / 40% BND portfolio**, a commonly used balanced portfolio.
+
+### 3. Simulate Your Strategy
+- Start with the **initial optimal weights** identified in Task 4.
+- "Hold" this portfolio over a defined period, such as one month.
+- Simulation options:
+  - **Simple**: Hold the initial weights throughout the backtesting period.
+  - **Advanced**: Perform **monthly rebalancing** back to target weights.
+
+### 4. Analyze Performance
+- Plot the **cumulative returns** of your strategy portfolio against the benchmark.
+- Calculate performance metrics for both portfolios:
+  - **Total Return**
+  - **Annualized Return**
+  - **Sharpe Ratio**
+  - **Maximum Drawdown**
+
+### 5. Conclude and Reflect
+- Compare your strategy against the benchmark:
+  - Did it outperform?
+  - What insights does the backtest provide about your model-driven approach?
+- Discuss the **limitations** of this backtest, including assumptions, data constraints, and market conditions.
+
+## Deliverables
+1. **Cumulative Returns Plot**  
+   - Visual comparison of the strategy portfolio vs. the benchmark portfolio.
+
+2. **Performance Metrics Table**  
+   - Include total return, annualized return, Sharpe ratio, and maximum drawdown for both portfolios.
+
+3. **Written Conclusion**  
+   - 1–2 paragraphs reflecting on the strategy’s performance, viability, and limitations.
