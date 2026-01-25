@@ -173,5 +173,51 @@ Evaluate all models using:
 
 ---
 
+# Task 3 - Forecast Future Market Trends
+
+## Objective
+Use the trained models from Task 2 to forecast Tesla's stock prices for the next 6–12 months and analyze the results to extract actionable business insights. Forecasts are meaningful only if they can be interpreted and inform decisions, so this task emphasizes visualization, trend analysis, and risk assessment.
+
+## Instructions
+
+### 1. Generate Future Forecasts
+- Use your best-performing model from Task 2 for multi-step forecasting:
+  - **ARIMA/SARIMA**: Use the `forecast()` or `predict()` methods to generate future values.
+  - **LSTM**: Perform iterative prediction, feeding each forecasted value back into the model to obtain the next step.
+- Forecast horizons should cover **6–12 months**.
+
+### 2. Visualize Forecasts with Confidence Intervals
+- Plot the forecast alongside historical data for context.
+- Include **confidence intervals** to show the expected range of future prices.
+- Clearly differentiate between:
+  - Historical data
+  - Test predictions
+  - Future forecasts
+- Use labels, legends, and colors to enhance readability.
+
+### 3. Perform Trend Analysis
+- Identify **long-term trends**: upward, downward, or stable.
+- Detect patterns or anomalies in the forecasted data.
+- Critically evaluate the **confidence intervals**:
+  - Observe how their width changes over the forecast horizon.
+  - Assess what this implies about the reliability and certainty of long-term predictions.
+
+### 4. Assess Market Opportunities and Risks
+- Outline **potential market opportunities**, such as expected price increases or favorable trends.
+- Identify **risks**, including high volatility, expected declines, or market uncertainties.
+- Discuss the **level of uncertainty** reflected in the confidence intervals and its impact on investment decisions.
+
+## Deliverables
+1. **Forecast Visualization**  
+   - A graph showing historical data, test predictions, and future forecasts with confidence intervals.
+
+2. **Trend Analysis Summary**  
+   - 1–2 paragraphs summarizing observed trends, anomalies, and insights from the forecast.
+
+3. **Opportunities and Risks**  
+   - A concise list of potential opportunities and risks based on the forecast.
+
+4. **Forecast Reliability Assessment**  
+   - Critical discussion of forecast reliability across different time horizons, informed by confidence interval behavior.
 
 
